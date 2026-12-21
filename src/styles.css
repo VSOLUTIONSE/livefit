@@ -911,6 +911,7 @@ button {
   font-weight: 600;
   line-height: 0.92;
   letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
   color: var(--lime);
 }
 

@@ -4,6 +4,7 @@ import Reviews from "./Reviews";
 import Faq from "./Faq";
 import BackToTop from "./BackToTop";
 import Services from "./Services";
+import Stats from "./Stats";
 import { images, logo, navLinks, phone, phoneHref, posts } from "./data";
 
 /* Horizontal arrow — buttons and section links (matches the design) */
@@ -255,16 +256,7 @@ export default function App() {
                 alt="Two people preparing a fresh, balanced meal together"
                 loading="lazy"
               />
-              <div className="stats">
-                <div className="stat">
-                  <span className="stat-num">0%</span>
-                  <span className="stat-label">Weight loss plans</span>
-                </div>
-                <div className="stat">
-                  <span className="stat-num">0%</span>
-                  <span className="stat-label">Healthy detox</span>
-                </div>
-              </div>
+              <Stats />
             </div>
           </div>
         </section>
