@@ -20,7 +20,7 @@ const ArrowRight = ({ size = 14 }: { size?: number }) => (
   </svg>
 );
 
-/* Diagonal arrow — only for the service circle buttons and outbound social links */
+/* Diagonal arrow — outbound social links */
 const ArrowUpRight = ({ size = 12 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 12 12" aria-hidden="true">
     <path
@@ -147,43 +147,72 @@ export default function App() {
       </header>
 
       <main>
-        <section className="hero" id="top">
-          <img
-            className="hero-bg"
-            src={images.heroBg}
-            alt=""
-            aria-hidden="true"
-            fetchPriority="high"
-          />
-          <div className="wrap hero-inner">
-            <h1 className="hero-title" data-reveal>
-              Lose Upto 10Kgs
-              <span>in 3 Months</span>
+        <section className="hero" id="top" aria-labelledby="hero-title">
+          <div className="hero-head" data-reveal>
+            <p className="hero-kicker">
+              <span className="hero-kicker__dot" aria-hidden="true" />
+              LivFit Nutrition Clinic · Bangalore
+            </p>
+            <h1
+              className="hero-title"
+              id="hero-title"
+              aria-label="Lose Upto 10Kgs in 3 Months"
+            >
+              <span className="hero-title__lead" aria-hidden="true">
+                Lose Upto
+              </span>
+              <span className="hero-title__big" aria-hidden="true">
+                10Kgs
+              </span>
+              <span className="hero-title__tail" aria-hidden="true">
+                in 3 Months
+              </span>
             </h1>
+          </div>
 
-            <div className="hero-foot" data-reveal style={{ "--d": "90ms" } as CSSProperties}>
-              <p className="hero-lede">
-                Losing up to 10kg in just 3 months is a realistic and achievable goal with the right
-                guidance and consistency. Our program focuses on healthy, sustainable weight loss through
-                balanced nutrition, simple workout routines, and lifestyle habits you can maintain
-                long-term.
-              </p>
-              <div className="hero-actions">
-                <a className="btn btn--lime" href="#services">
-                  Get Started
-                  <ArrowRight />
-                </a>
-                <a className="phone-link" href={phoneHref}>
-                  <span className="phone-dot" aria-hidden="true" />
-                  {phone}
-                </a>
-              </div>
+          <figure className="hero-visual" data-reveal>
+            <img
+              className="hero-bg"
+              src={images.heroBg}
+              alt="A woman enjoying a fresh salad bowl"
+              fetchPriority="high"
+            />
+          </figure>
+
+          <div className="hero-foot">
+            <p className="hero-lede" data-reveal style={{ "--d": "100ms" } as CSSProperties}>
+              Losing up to 10kg in just 3 months is a realistic and achievable goal with the right
+              guidance and consistency. Our program focuses on healthy, sustainable weight loss through
+              balanced nutrition, simple workout routines, and lifestyle habits you can maintain
+              long-term.
+            </p>
+
+            <div className="hero-actions" data-reveal style={{ "--d": "170ms" } as CSSProperties}>
+              <a className="btn btn--hero" href="#services">
+                Get Started
+                <ArrowRight />
+              </a>
+              <a className="phone-link" href={phoneHref}>
+                <span className="phone-dot" aria-hidden="true" />
+                {phone}
+              </a>
             </div>
 
-            <div className="hero-chips" data-reveal style={{ "--d": "180ms" } as CSSProperties}>
-              <span className="chip chip--lime">10+ years of experience</span>
-              <span className="chip chip--bone">Personalised diet plans</span>
-            </div>
+            <ul
+              className="hero-facts"
+              data-reveal
+              style={{ "--d": "240ms" } as CSSProperties}
+              aria-label="Why LivFit"
+            >
+              <li>
+                <span className="hero-facts__num">10+</span>
+                <span>years of experience</span>
+              </li>
+              <li>
+                <span className="hero-facts__mark" aria-hidden="true" />
+                <span>Personalised diet plans</span>
+              </li>
+            </ul>
           </div>
         </section>
 
