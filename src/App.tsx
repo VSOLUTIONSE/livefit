@@ -150,7 +150,6 @@ export default function App() {
         <section className="hero" id="top" aria-labelledby="hero-title">
           <div className="hero-head" data-reveal>
             <p className="hero-kicker">
-              <span className="hero-kicker__dot" aria-hidden="true" />
               LivFit Nutrition Clinic · Bangalore
             </p>
             <h1
@@ -193,7 +192,6 @@ export default function App() {
                 <ArrowRight />
               </a>
               <a className="phone-link" href={phoneHref}>
-                <span className="phone-dot" aria-hidden="true" />
                 {phone}
               </a>
             </div>
@@ -209,7 +207,6 @@ export default function App() {
                 <span>years of experience</span>
               </li>
               <li>
-                <span className="hero-facts__mark" aria-hidden="true" />
                 <span>Personalised diet plans</span>
               </li>
             </ul>
@@ -276,24 +273,15 @@ export default function App() {
           <div className="wrap mosaic-grid">
             <figure className="mosaic-item mosaic-item--tall" data-reveal>
               <img src={images.fitness} alt="Two friends balancing healthy eating with an active life" loading="lazy" />
-              <figcaption>
-                <span className="mosaic-dot" aria-hidden="true" />
-                Fitness Nutrition
-              </figcaption>
+              <figcaption>Fitness Nutrition</figcaption>
             </figure>
             <figure className="mosaic-item" data-reveal style={{ "--d": "90ms" } as CSSProperties}>
               <img src={images.pregnancy} alt="A pregnant woman drinking water" loading="lazy" />
-              <figcaption>
-                <span className="mosaic-dot" aria-hidden="true" />
-                Pregnancy Nutrition
-              </figcaption>
+              <figcaption>Pregnancy Nutrition</figcaption>
             </figure>
             <figure className="mosaic-item mosaic-item--short" data-reveal style={{ "--d": "180ms" } as CSSProperties}>
               <img src={images.kids} alt="Children baking together in a kitchen" loading="lazy" />
-              <figcaption>
-                <span className="mosaic-dot" aria-hidden="true" />
-                Kids Nutrition
-              </figcaption>
+              <figcaption>Kids Nutrition</figcaption>
             </figure>
           </div>
         </section>
