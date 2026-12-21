@@ -2,7 +2,9 @@ import { useEffect, useState } from "react";
 import type { CSSProperties, FormEvent } from "react";
 import Reviews from "./Reviews";
 import Faq from "./Faq";
-import { images, logo, navLinks, phone, phoneHref, posts, services } from "./data";
+import BackToTop from "./BackToTop";
+import Services from "./Services";
+import { images, logo, navLinks, phone, phoneHref, posts } from "./data";
 
 /* Horizontal arrow — buttons and section links (matches the design) */
 const ArrowRight = ({ size = 14 }: { size?: number }) => (
@@ -110,7 +112,8 @@ export default function App() {
   };
 
   return (
-    <div className="page">
+    <>
+      <div className="page">
       <header className="nav">
         <div className="wrap nav-inner">
           <a className="logo" href="#top" aria-label="LivFit home">
@@ -199,50 +202,7 @@ export default function App() {
           </div>
         </section>
 
-        <section className="sec services" id="services">
-          <div className="wrap services-grid">
-            <div className="services-intro" data-reveal>
-              <h2 className="h2">What Services do LivFit offer</h2>
-              <p className="body-copy">
-                LivFit isn’t just a nutrition clinic; it’s a lifestyle transformation hub in Bangalore.
-                Our experienced dietitians and nutritionists specialise in weight management, diet
-                consultation, and offering personalised meal plans that cater to your nutritional needs.
-                LivFit experts stands out among dietitians in Bangalore, providing instant appointment
-                booking and a range of services, including sports nutrition and medical nutrition therapy.
-              </p>
-              <a className="text-link" href="#appointment">
-                Book A Consultation
-                <ArrowRight />
-              </a>
-            </div>
-
-            <ol className="service-list">
-              {services.map((s, i) => {
-                const hot = s.name === "Weight Management Nutrition";
-                return (
-                  <li key={s.name} className={hot ? "service is-hot" : "service"} data-reveal>
-                    <span className="service-index">{String(i + 1).padStart(2, "0")}</span>
-                    <span className="service-thumb">
-                      <img src={s.image} alt="" loading="lazy" />
-                    </span>
-                    <a className="service-name" href={s.href} target="_blank" rel="noreferrer">
-                      {s.name}
-                    </a>
-                    <a
-                      className="service-go"
-                      href={s.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={`Open ${s.name}`}
-                    >
-                      <ArrowUpRight size={12} />
-                    </a>
-                  </li>
-                );
-              })}
-            </ol>
-          </div>
-        </section>
+        <Services />
 
         <section className="sec about" id="about">
           <div className="wrap about-grid">
@@ -512,21 +472,6 @@ export default function App() {
 
           <div className="footer-bottom">
             <span>© LivFit 2024. All rights reserved.</span>
-            <a className="to-top" href="#top">
-              Scroll to top
-              <span className="to-top-btn" aria-hidden="true">
-                <svg width="10" height="12" viewBox="0 0 10 12">
-                  <path
-                    d="M5 11V1M1 5l4-4 4 4"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.4"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </span>
-            </a>
           </div>
         </div>
 
@@ -534,6 +479,8 @@ export default function App() {
           LivFit
         </div>
       </footer>
-    </div>
+      </div>
+      <BackToTop />
+    </>
   );
 }
