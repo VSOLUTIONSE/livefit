@@ -215,21 +215,6 @@ export default function App() {
           </div>
         </section>
 
-        <section className="offer" aria-label="Current offer">
-          <div className="wrap offer-inner">
-            <p className="offer-title">Lose Upto 10Kgs in 3 Months</p>
-            <a
-              className="offer-link"
-              href="https://wa.me/919972035503?text=Hi%20LivFit,%20I%20would%20like%20to%20know%20more%20about%20the%20current%20promotions.%20Please%20share%20details%20and%20offers."
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span>Call/WhatsApp +91 99720 35503 to avail offer</span>
-              <ArrowRight />
-            </a>
-          </div>
-        </section>
-
         <Services />
 
         <section className="sec about" id="about">

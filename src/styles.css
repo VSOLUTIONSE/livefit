@@ -362,6 +362,7 @@ button {
     ". head visual"
     ". foot visual";
   min-height: clamp(660px, calc(100svh - 88px), 900px);
+  padding-bottom: clamp(22px, 2.6vw, 38px);
   background: var(--bone);
   color: var(--ink);
 }
@@ -549,54 +550,13 @@ button {
   text-transform: none;
 }
 
-/* ---------- offer ---------- */
-
-.offer {
-  background: var(--ink);
-  color: var(--bone);
-  padding-block: 22px;
-}
-
-.offer-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px 40px;
-  flex-wrap: wrap;
-}
-
-.offer-title {
-  margin: 0;
-  font-family: var(--display);
-  font-size: clamp(20px, 2vw, 26px);
-  font-weight: 500;
-  letter-spacing: -0.02em;
-}
-
-.offer-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--lime);
-  border-bottom: 1px solid rgba(183, 218, 126, 0.35);
-  padding-bottom: 3px;
-  transition: gap 0.3s var(--ease), border-color 0.3s var(--ease);
-}
-
-.offer-link:hover {
-  gap: 15px;
-  border-color: var(--lime);
-}
-
 /* ---------- services: full-bleed cinematic showcase ---------- */
 
 .services-cine {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  padding-block: clamp(64px, 8vw, 108px);
+  padding-block: clamp(88px, 9.5vw, 132px) clamp(64px, 8vw, 108px);
   background: #052f16;
   color: var(--bone);
 }
@@ -2107,6 +2067,7 @@ button {
       "visual"
       "foot";
     min-height: 0;
+    padding-bottom: 0;
   }
 
   .hero-head {
@@ -2315,15 +2276,9 @@ button {
     font-size: 10px;
   }
 
-  .offer-inner {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
   /* services: single-column rail, full-width tap targets */
   .services-cine {
-    padding-block: 56px 64px;
+    padding-block: 72px 64px;
   }
 
   .services-cine__intro .h2 {
