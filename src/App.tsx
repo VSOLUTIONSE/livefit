@@ -5,6 +5,7 @@ import Faq from "./Faq";
 import BackToTop from "./BackToTop";
 import Services from "./Services";
 import Stats from "./Stats";
+import YoutubeSection from "./YoutubeSection";
 import { images, logo, navLinks, phone, phoneHref, posts } from "./data";
 
 /* Horizontal arrow — buttons and section links (matches the design) */
@@ -260,6 +261,8 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        <YoutubeSection />
 
         <section className="mosaic" aria-label="Nutrition moments">
           <div className="wrap mosaic-grid">
