@@ -116,6 +116,7 @@ export default function Services() {
               alt=""
               loading={i === 0 ? "eager" : "lazy"}
               decoding="async"
+              style={service.focus ? { objectPosition: service.focus } : undefined}
             />
           </div>
         ))}

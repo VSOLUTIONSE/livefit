@@ -3,30 +3,59 @@ const U = "https://livfit.today/wp-content/uploads";
 export const logo = `${U}/2024/04/lf-logo2.png`;
 
 export const images = {
-  heroBg: `${U}/2026/02/hero2-2-1.jpeg`,
-  nutritionist: `${U}/2024/05/nutritionist-dietitian-woman-writing-diet-plan-with-healthy-vegetables-fruits-healthcare-diet-concept-female-nutritionist-with-fruits-working-her-desk_120485-7909_11zon.png`,
-  meals: `${U}/2024/04/women-preparing-healthy-meals-front-view_23-2149894882.jpg`,
-  fitness: `${U}/2024/04/two-sporty-friends-strive-balance-their-healthy-eating-indulgent-desires_1187-369588.jpg`,
-  pregnancy: `${U}/2024/05/side-view-pregnant-woman-drinking-water_23-2148302065.jpg`,
-  kids: `${U}/2024/05/happy-children-girls-with-bread-cookies-playing-with-flour-laugh-kitchen_336744-410.jpg`,
-  family: `${U}/2024/05/medium-shot-grandparents-grandkids_23-2148962464.jpg`,
-  genetics: `${U}/2024/05/composite-image-happy-female-medical-team-against-medical-background-with-blue-dna-helix_1134-54839.jpg`,
-  medical: `${U}/2024/05/Picture21.png`,
-  sports: `${U}/2024/05/sports-drink-portrait-woman-with-protein-shake-bottle-health-wellness-energy-benefits-exercise-outdoor-hiking-person-with-smoothie-nutrition-diet-after-workout_590464-278092.jpg`,
+  heroBg: "/images/hero-healthy-bowl.jpg",
+  aboutConsult: "/images/about-consultation.jpg",
+  family: "/images/svc-family-nutrition.jpg",
+  fitness: "/images/svc-fitness-nutrition.jpg",
+  genetics: "/images/svc-genetics-nutrition.jpg",
+  pregnancy: "/images/svc-pregnancy-nutrition.jpg",
+  medical: "/images/svc-medical-nutrition.jpg",
+  weight: "/images/svc-weight-management.jpg",
+  wellness: "/images/svc-wellness-consultation.jpg",
+  sports: "/images/svc-sports-nutrition.jpg",
+  kids: "/images/svc-kids-nutrition.jpg",
+  mosaicFitness: "/images/mosaic-fitness.jpg",
+  mosaicPregnancy: "/images/mosaic-pregnancy.jpg",
+  mosaicKids: "/images/mosaic-kids.jpg",
 };
 
-export type Service = { name: string; image: string; href: string };
+export type Service = { name: string; image: string; href: string; focus?: string };
 
 export const services: Service[] = [
   { name: "Family Nutrition", image: images.family, href: "https://livfit.today/family-nutrition/" },
-  { name: "Fitness Nutrition", image: images.fitness, href: "https://livfit.today/fitness-nutrition/" },
-  { name: "Genetics Nutrition", image: images.genetics, href: "https://livfit.today/genetic-nutrition/" },
-  { name: "Pregnancy Nutrition", image: images.pregnancy, href: "https://livfit.today/pregnancy-nutrition/" },
-  { name: "Medical Nutrition", image: images.medical, href: "https://livfit.today/medical-nutrition/" },
-  { name: "Weight Management Nutrition", image: images.meals, href: "https://livfit.today/weight-management/" },
-  { name: "Wellness Consultation", image: images.nutritionist, href: "https://livfit.today/wellness-consultation/" },
-  { name: "Sports Nutrition", image: images.sports, href: "https://livfit.today/sports-nutrition/" },
-  { name: "Kids Nutrition", image: images.kids, href: "https://livfit.today/kids-nutrition/" },
+  { name: "Fitness Nutrition", image: images.fitness, href: "https://livfit.today/fitness-nutrition/", focus: "50% 45%" },
+  {
+    name: "Genetics Nutrition",
+    image: images.genetics,
+    href: "https://livfit.today/genetic-nutrition/",
+    focus: "50% 45%",
+  },
+  {
+    name: "Pregnancy Nutrition",
+    image: images.pregnancy,
+    href: "https://livfit.today/pregnancy-nutrition/",
+    focus: "50% 25%",
+  },
+  { name: "Medical Nutrition", image: images.medical, href: "https://livfit.today/medical-nutrition/", focus: "50% 45%" },
+  {
+    name: "Weight Management Nutrition",
+    image: images.weight,
+    href: "https://livfit.today/weight-management/",
+    focus: "50% 50%",
+  },
+  {
+    name: "Wellness Consultation",
+    image: images.wellness,
+    href: "https://livfit.today/wellness-consultation/",
+    focus: "50% 45%",
+  },
+  {
+    name: "Sports Nutrition",
+    image: images.sports,
+    href: "https://livfit.today/sports-nutrition/",
+    focus: "50% 22%",
+  },
+  { name: "Kids Nutrition", image: images.kids, href: "https://livfit.today/kids-nutrition/", focus: "50% 45%" },
 ];
 
 export type Review = { name: string; text: string };
@@ -121,25 +150,25 @@ export const posts: Post[] = [
   {
     title: "10 Early Morning Drinks for Weight Loss (with Recipes)",
     date: "May 7, 2024",
-    image: `${U}/2024/05/2533d413-9424-4668-ba23-3f27bb6bf539-890x664.jpg`,
+    image: "/images/blog-morning-drinks.jpg",
     href: "https://livfit.today/10-early-morning-drinks-for-weight-loss/",
   },
   {
     title: "Top 5 Low Cost Nutritious Foods in India You Can Get",
     date: "May 2, 2024",
-    image: `${U}/2024/05/4c5f6933-4c53-424a-8457-a55aaa18a160-890x664.jpg`,
+    image: "/images/blog-indian-foods.jpg",
     href: "https://livfit.today/5-low-cost-nutritious-foods-in-india/",
   },
   {
     title: "Is Eating Puffed Rice Good For Weight Loss?",
     date: "April 16, 2024",
-    image: `${U}/2025/04/unnamed-2.jpg`,
+    image: "/images/blog-puffed-rice.jpg",
     href: "https://livfit.today/is-puffed-rice-good-for-weight-loss/",
   },
   {
     title: "Upma Calories – How Many Calories Are in 1 Cup of Upma?",
     date: "April 10, 2024",
-    image: `${U}/2025/02/image-12.jpeg`,
+    image: "/images/blog-upma.jpg",
     href: "https://livfit.today/calories-in-1-cup-of-upma/",
   },
 ];

@@ -175,7 +175,7 @@ export default function App() {
             <img
               className="hero-bg"
               src={images.heroBg}
-              alt="A woman enjoying a fresh salad bowl"
+              alt="A woman enjoying a fresh fruit bowl in a bright kitchen"
               fetchPriority="high"
             />
           </figure>
@@ -238,8 +238,8 @@ export default function App() {
             <div className="about-media" data-reveal style={{ "--d": "120ms" } as CSSProperties}>
               <img
                 className="about-photo"
-                src={images.meals}
-                alt="Two people preparing a fresh, balanced meal together"
+                src={images.aboutConsult}
+                alt="A nutritionist and client talking through healthy meal ideas in a bright kitchen"
                 loading="lazy"
               />
               <Stats />
@@ -252,15 +252,27 @@ export default function App() {
         <section className="mosaic" aria-label="Nutrition moments">
           <div className="wrap mosaic-grid">
             <figure className="mosaic-item mosaic-item--tall" data-reveal>
-              <img src={images.fitness} alt="Two friends balancing healthy eating with an active life" loading="lazy" />
+              <img
+                src={images.mosaicFitness}
+                alt="A smiling athlete holding a green smoothie and resistance band"
+                loading="lazy"
+              />
               <figcaption>Fitness Nutrition</figcaption>
             </figure>
             <figure className="mosaic-item" data-reveal style={{ "--d": "90ms" } as CSSProperties}>
-              <img src={images.pregnancy} alt="A pregnant woman drinking water" loading="lazy" />
+              <img
+                src={images.mosaicPregnancy}
+                alt="A pregnant woman preparing a healthy meal in a sunlit kitchen"
+                loading="lazy"
+              />
               <figcaption>Pregnancy Nutrition</figcaption>
             </figure>
             <figure className="mosaic-item mosaic-item--short" data-reveal style={{ "--d": "180ms" } as CSSProperties}>
-              <img src={images.kids} alt="Children baking together in a kitchen" loading="lazy" />
+              <img
+                src={images.mosaicKids}
+                alt="Children enjoying fresh snacks outdoors"
+                loading="lazy"
+              />
               <figcaption>Kids Nutrition</figcaption>
             </figure>
           </div>
