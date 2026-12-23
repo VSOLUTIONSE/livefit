@@ -45,38 +45,45 @@ function AppointmentForm() {
   };
 
   return (
-    <form className="appt" onSubmit={submit}>
+    <form className="appt" onSubmit={submit} aria-label="Request an appointment">
       <div className="appt-head">
-        <span className="appt-kicker">Fill in your details</span>
-        <span className="appt-badge">Free</span>
+        <span className="appt-kicker">Request Appointment</span>
+        <span className="appt-meta">
+          <a className="appt-call" href={phoneHref}>
+            or call {phone}
+          </a>
+          <span className="appt-badge">Free</span>
+        </span>
       </div>
       {sent ? (
-        <p className="appt-done">
+        <p className="appt-done" role="status">
           Thank you — your request is in. Our team will call you back on the number you shared.
         </p>
       ) : (
-        <>
-          <label className="field">
-            <span>Full name</span>
-            <input name="name" type="text" placeholder="Your name" autoComplete="name" required />
-          </label>
-          <label className="field">
-            <span>Email Address</span>
-            <input name="email" type="email" placeholder="you@email.com" autoComplete="email" required />
-          </label>
-          <label className="field">
-            <span>Phone Number</span>
-            <input name="phone" type="tel" placeholder="+91" autoComplete="tel" required />
-          </label>
-          <label className="field">
-            <span>Message</span>
-            <input name="message" type="text" placeholder="What would you like help with?" />
-          </label>
-          <button className="btn btn--dark btn--full" type="submit">
+        <div className="appt-body">
+          <div className="appt-fields">
+            <label className="field">
+              <span>Full name</span>
+              <input name="name" type="text" placeholder="Your name" autoComplete="name" required />
+            </label>
+            <label className="field">
+              <span>Email Address</span>
+              <input name="email" type="email" placeholder="you@email.com" autoComplete="email" required />
+            </label>
+            <label className="field">
+              <span>Phone Number</span>
+              <input name="phone" type="tel" placeholder="+91" autoComplete="tel" required />
+            </label>
+            <label className="field">
+              <span>Message</span>
+              <input name="message" type="text" placeholder="How can we help?" />
+            </label>
+          </div>
+          <button className="btn btn--dark appt-submit" type="submit">
             Submit
             <ArrowRight />
           </button>
-        </>
+        </div>
       )}
     </form>
   );
@@ -188,20 +195,19 @@ export default function App() {
               long-term.
             </p>
 
-            <div className="hero-actions" data-reveal style={{ "--d": "170ms" } as CSSProperties}>
-              <a className="btn btn--hero" href="#services">
-                Get Started
-                <ArrowRight />
-              </a>
-              <a className="phone-link" href={phoneHref}>
-                {phone}
-              </a>
+            <div
+              className="hero-form"
+              id="appointment"
+              data-reveal
+              style={{ "--d": "160ms" } as CSSProperties}
+            >
+              <AppointmentForm />
             </div>
 
             <ul
               className="hero-facts"
               data-reveal
-              style={{ "--d": "240ms" } as CSSProperties}
+              style={{ "--d": "230ms" } as CSSProperties}
               aria-label="Why LivFit"
             >
               <li>
@@ -405,26 +411,6 @@ export default function App() {
                   <ArrowRight />
                 </a>
               </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="sec appointment" id="appointment">
-          <div className="wrap appt-grid">
-            <div className="appt-copy" data-reveal>
-              <h2 className="h2 h2--light">Request Appointment</h2>
-              <p>
-                Tell us a little about yourself and we’ll call you back to arrange your free consultation
-                with one of our dietitians.
-              </p>
-              <div className="appt-contact">
-                <span>Call / WhatsApp</span>
-                <a href={phoneHref}>{phone}</a>
-              </div>
-            </div>
-
-            <div data-reveal style={{ "--d": "120ms" } as CSSProperties}>
-              <AppointmentForm />
             </div>
           </div>
         </section>
